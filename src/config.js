@@ -2,7 +2,7 @@
 //
 // After deploying with `vercel --prod`, replace this with your real URL,
 // e.g. 'https://mb-traders-backend-mongo.vercel.app/api'
-export const API_BASE_URL = 'http://192.168.1.9:4000/api';
+export const API_BASE_URL = 'https://mb-traders-backend.vercel.app/api';
 
 // ---- For local testing against your backend running on your own PC ----
 // 1. Run the backend locally: cd mb-traders-backend-mongo && npm run dev
